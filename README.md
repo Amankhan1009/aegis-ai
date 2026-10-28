@@ -194,6 +194,7 @@ recorded operational evidence.
 
 ## Documentation
 
+- [Comprehensive platform guide and workflow](docs/FULL_PROJECT_WORKFLOW_AND_EXPLANATION.md)
 - [Project roadmap](docs/PROJECT_ROADMAP.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [API contracts](docs/API_CONTRACTS.md)
